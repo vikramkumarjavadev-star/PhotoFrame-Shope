@@ -1,0 +1,5 @@
+{
+  "name": "DCRSPhotography",
+  "description": "A modern, fast-loading, mobile-responsive website for a photo frame shop named 'DCRSPhotography'. The inventory is designed to be updated dynamically, and the cart system allows for seamless checkout via WhatsApp or Telegram.",
+  "requestFramePermissions": []
+}
